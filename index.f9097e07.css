@@ -1,0 +1,2 @@
+.body{margin:0}.stars{align-items:center;display:flex}.stars__star{background-image:url(icon-stars--gray.5455f028.png);background-position:50%;width:16px;height:15px;display:block}.stars__star:not(:last-child){margin-right:4px}.stars--1 .stars__star:nth-child(-n+1),.stars--2 .stars__star:nth-child(-n+2),.stars--3 .stars__star:nth-child(-n+3),.stars--4 .stars__star:nth-child(-n+4),.stars--5 .stars__star:nth-child(-n+5){background-image:url(icon-stars--yellow.5f419104.png)}
+/*# sourceMappingURL=index.f9097e07.css.map */
